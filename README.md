@@ -1,50 +1,107 @@
-<!--
-**issa-halabi/issa-halabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Issa Al-Halabi 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Senior Software Engineer — Backend, Cloud & Distributed Systems</b><br/>
+  7+ years building scalable backend systems, microservices, and cloud-native platforms<br/>
+  across <b>e-commerce · fintech · AI · IoT · EdTech · Web3</b>.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  📍 Al Khobar, Saudi Arabia &nbsp;·&nbsp; open to senior roles across the Gulf<br/>
+  <a href="https://issahalabi.com">🌐 issahalabi.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/issahalabi/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:issa.halabi.99@gmail.com">Email</a>
+</p>
 
-# Issa's README
+---
 
-## Introduction
-Hi there! Welcome to my README. I'm Issa Al-Halabi, and this document serves as a guide to understanding who I am, what I do, and how I work.
+## About
 
-## About Me
-Hello, I'm a Software Engineer passionate about creating user-friendly software. I believe in building apps and systems that work seamlessly for people, and I'm always excited to develop software that enhances users' lives.
+I design and ship high-performance backend architectures and lead engineering initiatives that deliver reliable products at scale — with a focus on **scalability, performance, security, API design, observability, and DevOps automation**.
 
-## Skills & Expertise
-- **Technical Skills**: Node.js, React.js, Next.js, MongoDB, Postgres, Docker, AWS
-- **Soft Skills**: Communication, Leadership, Teamwork
-- **Domain Expertise**: Software & DevOps Engineer
+- 🔭 Currently building a **scalable e-commerce platform** (admin dashboard, website builder, storefront) on a microservices + AWS EKS architecture.
+- 🧠 Deep into **AI engineering** — LLM workflows, RAG, agents (CrewAI), and Claude/OpenAI integrations.
+- ⛓️ Shipped **Web3 / RWA marketplace** systems — NestJS microservices, blockchain workers, serverless pipelines.
+- 🧩 I care about distributed systems, event-driven design, and clean observability (distributed tracing, Grafana).
 
-## Projects
-I've worked on various projects that showcase my skills and interests. Some notable ones include:
-- **Banking Application**: Back-end engineer with a DevOps role in the banking sector.
-- **Payment System Monitoring**: Designed payment system for university professors.
+---
 
-## Work Style
-I like working together to solve problems and communicate openly. I follow a flexible method called Agile to get the best results.
+## Tech Stack
 
-## Interests & Hobbies
-When I'm not working, I like taking walks outside and enjoying nature's beauty. I also find pleasure in watching and exploring the amazing things in the natural world.
+**Languages & Frameworks**
 
-## How to Reach Me
-- **Email**: issa.halabi.99@gmail.com
-- **LinkedIn**: https://www.linkedin.com/in/issahalabi/
-- **Twitter**: https://twitter.com/issahalabi99
-- **Website/Blog**: https://issahalabi.com
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 
-## Collaboration
-I'm open to collaborations, discussions, or just a friendly chat! Feel free to reach out if you're interested in exploring ideas that can help us learn more and understand better.
+**Cloud & DevOps**
 
-## Closing Note
-Thank you for taking the time to read my README. I'm excited about the possibilities of connecting and collaborating. Let's create something amazing together!
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+**AI & Web3**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=flat&logo=ethereum&logoColor=white)
+
+> **Architecture:** Microservices · Distributed Systems · Event-Driven (Kafka, RabbitMQ, SSE, Socket.io) · Serverless (Lambda, Step Functions)
+>
+> **Practices:** Distributed Tracing · Observability · CI/CD · Stripe · Keycloak/JWT · Jest · Agile/Scrum
+
+---
+
+## Experience Highlights
+
+- **Senior Software Engineer** · Tamm, Dammam, KSA *(2026 – present)* — e-commerce platform, microservices, IoT, AWS migration, Claude AI adoption.
+- **Senior Software Engineer** · Polytrade, Dubai *(2024 – 2025)* — RWA marketplace on AWS; NestJS microservices, Web3 workers; cut Docker images 90% & CI/CD runtimes 50%.
+- **Senior Software Engineer** · Drive Terra, Dubai *(2023 – 2024)* — led a team of 5; MERN apps, APISIX + Keycloak, IoT (Socket.io/RabbitMQ), Stripe.
+- **Software Engineer** · Eurisko Mobility, Lebanon *(2021 – 2022)* — Node.js microservices; SQL→MongoDB (+40% perf); banking app with 5+ payment gateways.
+
+🎓 MSc Software Engineering · BSc Computer Science
+
+---
+
+## Featured Projects
+
+| Project | What it is |
+| --- | --- |
+| **Personality Plus AI App** | Bilingual (EN/AR) AI personality platform — adaptive AI-driven assessments on Supabase, built with Claude. |
+| **LLM Campaign Manager** | Multi-agent campaign manager (CrewAI + OpenAI) across Twitter, Telegram & finance APIs. |
+| **AI Video Processing Platform** | Scalable video rendering (Flask, FFmpeg, MoviePy) on AWS EC2/S3 + EventBridge→Lambda. |
+| **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI. |
+
+More on my site → **[issahalabi.com](https://issahalabi.com)**
+
+---
+
+## Let's Connect
+
+<p align="center">
+  <a href="https://issahalabi.com"><img src="https://img.shields.io/badge/Portfolio-issahalabi.com-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/issahalabi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:issa.halabi.99@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+<p align="center"><i>Backend depth, full-stack reach — building systems that scale.</i></p>
