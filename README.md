@@ -76,6 +76,7 @@ I design and ship high-performance backend architectures and lead engineering in
 - **Senior Software Engineer** · Polytrade, Dubai *(2024 – 2025)* — RWA marketplace on AWS; NestJS microservices, Web3 workers; cut Docker images 90% & CI/CD runtimes 50%.
 - **Senior Software Engineer** · Drive Terra, Dubai *(2023 – 2024)* — led a team of 5; MERN apps, APISIX + Keycloak, IoT (Socket.io/RabbitMQ), Stripe.
 - **Software Engineer** · Eurisko Mobility, Lebanon *(2021 – 2022)* — Node.js microservices; SQL→MongoDB (+40% perf); banking app with 5+ payment gateways.
+- **Full Stack Developer** · Imperium Code, Beirut *(2019 – 2020)* — 10+ responsive web apps; full-stack (PHP, MySQL, JavaScript); RESTful APIs & reusable UI components.
 
 🎓 MSc Software Engineering · BSc Computer Science
 
