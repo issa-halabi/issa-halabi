@@ -79,6 +79,8 @@ I design and ship high-performance backend architectures and lead engineering in
 - **Full Stack Developer** · Imperium Code, Beirut *(2019 – 2020)* — 10+ responsive web apps; full-stack (PHP, MySQL, JavaScript); RESTful APIs & reusable UI components.
 
 🎓 MSc Software Engineering · BSc Computer Science
+📜 Solidity Bootcamp — Encode Club (Cert #11269) · Claude Code — Academind
+🗣️ Arabic (native) · English (fluent)
 
 ---
 
@@ -90,6 +92,7 @@ I design and ship high-performance backend architectures and lead engineering in
 | **LLM Campaign Manager** | Multi-agent campaign manager (CrewAI + OpenAI) across Twitter, Telegram & finance APIs. |
 | **AI Video Processing Platform** | Scalable video rendering (Flask, FFmpeg, MoviePy) on AWS EC2/S3 + EventBridge→Lambda. |
 | **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI. |
+| **Web Performance & UX** | Full-stack performance work (Akamai, ImageKit, BranchIO, AWS Lambda) — ~30% faster frontend. |
 
 More on my site → **[issahalabi.com](https://issahalabi.com)**
 
