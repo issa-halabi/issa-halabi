@@ -20,9 +20,10 @@
 I design and ship high-performance backend architectures and lead engineering initiatives that deliver reliable products at scale — with a focus on **scalability, performance, security, API design, observability, and DevOps automation**.
 
 - 🔭 Currently building a **multi-tenant e-commerce platform** (15 microservices, 40+ integrations) on an AWS EKS architecture.
-- 🧠 Deep into **AI-assisted development** — LLM workflows, agentic systems, and OpenAI/LangChain integrations.
+- 🧠 Focused on **AI-assisted development** and engineering automation using OpenAI and LangChain.
 - ⛓️ Shipped **Web3 / RWA marketplace** systems — NestJS microservices, blockchain workers across 6 networks, serverless pipelines.
-- 🧩 I care about distributed systems, event-driven design, and clean observability (distributed tracing, Grafana).
+- 🚀 Established **AI-assisted workflows**, reducing onboarding from 3 months to 1 week and accelerating release cycles by 200%.
+- 🧩 Focused on distributed systems, event-driven architectures, and observability.
 
 ---
 
@@ -52,9 +53,13 @@ I design and ship high-performance backend architectures and lead engineering in
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+**Messaging**
+
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 **AI & Web3**
 
@@ -101,9 +106,9 @@ I design and ship high-performance backend architectures and lead engineering in
 | Project | What it is |
 | --- | --- |
 | **AI Video Processing Platform** | Distributed video processing (Python, RabbitMQ, Celery) — queue-based pipelines with retries on AWS Lambda + S3. |
-| **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI APIs. |
-| **Web Performance & Media Delivery** | Frontend perf +30% (Akamai, ImageKit); BranchIO deep-linking & AWS Lambda workflows. |
 | **Banking Application** | Backend APIs with Kafka integration to core banking; 55% test coverage; K8s deploys via ArgoCD & Rancher. |
+| **Web Performance & Media Delivery** | Frontend perf +30% (Akamai, ImageKit); BranchIO deep-linking & AWS Lambda workflows. |
+| **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI APIs. |
 
 More on my site → **[issahalabi.com](https://issahalabi.com)**
 
