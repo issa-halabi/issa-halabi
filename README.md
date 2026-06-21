@@ -23,7 +23,7 @@ I design and ship high-performance backend architectures and lead engineering in
 - 🧠 Focused on **AI-assisted development** and engineering automation using OpenAI and LangChain.
 - ⛓️ Shipped **Web3 / RWA marketplace** systems — NestJS microservices, blockchain workers across 6 networks, serverless pipelines.
 - 🚀 Established **AI-assisted workflows**, reducing onboarding from 3 months to 1 week and accelerating release cycles by 200%.
-- 🧩 Focused on distributed systems, event-driven architectures, and observability.
+- 🧩 Focused on distributed systems, event-driven architectures, observability, and developer productivity.
 
 ---
 
@@ -78,7 +78,7 @@ I design and ship high-performance backend architectures and lead engineering in
 
 ## Experience Highlights
 
-- **Senior Software Engineer** · Tamm, Dammam, KSA *(Jan 2026 – present)* — architected a multi-tenant e-commerce platform (15 microservices, 40+ integrations) on AWS EKS + Grafana; led a team of 8; cut infra costs 50% & manual ops 70%; onboarding 3 months → 1 week via AI-assisted workflows.
+- **Senior Software Engineer** · Tamm, Dammam, KSA *(Jan 2026 – present)* — leading architecture of a multi-tenant e-commerce platform (15 microservices, 40+ integrations) on AWS EKS + Grafana; led a team of 8; cut infra costs 50% & manual ops 70%; onboarding 3 months → 1 week via AI-assisted workflows.
 - **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 – Nov 2025)* — 7 microservices powering an RWA marketplace across 6 blockchain networks; zero-downtime AWS account migration (12 services); cut Docker images 90% & CI/CD runtimes 50%.
 - **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 – Aug 2024)* — led 5 & mentored 3; APISIX + Keycloak (8+ identity providers); IoT/RabbitMQ for 100+ bikes & 300+ battery stations.
 - **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 – Nov 2022)* — 10+ Node.js microservices; +40% DB perf via schema optimization; mobile banking app with 5+ payment gateways.
