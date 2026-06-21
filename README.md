@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Issa Al-Halabi 👋</h1>
 
 <p align="center">
-  <b>Senior Software Engineer — Backend, Cloud & Distributed Systems</b><br/>
+  <b>Senior Software Engineer — Node.js, AWS & Distributed Systems</b><br/>
   7+ years building scalable backend systems, microservices, and cloud-native platforms<br/>
   across <b>e-commerce · fintech · AI · IoT · EdTech · Web3</b>.
 </p>
 
 <p align="center">
-  📍 Al Khobar, Saudi Arabia &nbsp;·&nbsp; open to senior roles across the Gulf<br/>
+  📍 Al Khobar, Saudi Arabia &nbsp;·&nbsp; 🇱🇧 Lebanese &nbsp;·&nbsp; open to senior roles across the Gulf<br/>
   <a href="https://issahalabi.com">🌐 issahalabi.com</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/issahalabi/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:issa.halabi.99@gmail.com">Email</a>
@@ -19,9 +19,9 @@
 
 I design and ship high-performance backend architectures and lead engineering initiatives that deliver reliable products at scale — with a focus on **scalability, performance, security, API design, observability, and DevOps automation**.
 
-- 🔭 Currently building a **scalable e-commerce platform** (admin dashboard, website builder, storefront) on a microservices + AWS EKS architecture.
-- 🧠 Deep into **AI engineering** — LLM workflows, RAG, agents (CrewAI), and Claude/OpenAI integrations.
-- ⛓️ Shipped **Web3 / RWA marketplace** systems — NestJS microservices, blockchain workers, serverless pipelines.
+- 🔭 Currently building a **multi-tenant e-commerce platform** (15 microservices, 40+ integrations) on an AWS EKS architecture.
+- 🧠 Deep into **AI-assisted development** — LLM workflows, agentic systems, and OpenAI/LangChain integrations.
+- ⛓️ Shipped **Web3 / RWA marketplace** systems — NestJS microservices, blockchain workers across 6 networks, serverless pipelines.
 - 🧩 I care about distributed systems, event-driven design, and clean observability (distributed tracing, Grafana).
 
 ---
@@ -34,7 +34,7 @@ I design and ship high-performance backend architectures and lead engineering in
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
@@ -58,11 +58,12 @@ I design and ship high-performance backend architectures and lead engineering in
 
 **AI & Web3**
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
 ![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=flat&logo=ethereum&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat&logoColor=black)
+![Alchemy](https://img.shields.io/badge/Alchemy-0E76FD?style=flat&logoColor=white)
 
 > **Architecture:** Microservices · Distributed Systems · Event-Driven (Kafka, RabbitMQ, SSE, Socket.io) · Serverless (Lambda, Step Functions)
 >
@@ -72,15 +73,26 @@ I design and ship high-performance backend architectures and lead engineering in
 
 ## Experience Highlights
 
-- **Senior Software Engineer** · Tamm, Dammam, KSA *(2026 – present)* — e-commerce platform, microservices, IoT, AWS migration, Claude AI adoption.
-- **Senior Software Engineer** · Polytrade, Dubai *(2024 – 2025)* — RWA marketplace on AWS; NestJS microservices, Web3 workers; cut Docker images 90% & CI/CD runtimes 50%.
-- **Senior Software Engineer** · Drive Terra, Dubai *(2023 – 2024)* — led a team of 5; MERN apps, APISIX + Keycloak, IoT (Socket.io/RabbitMQ), Stripe.
-- **Software Engineer** · Eurisko Mobility, Lebanon *(2021 – 2022)* — Node.js microservices; SQL→MongoDB (+40% perf); banking app with 5+ payment gateways.
-- **Full Stack Developer** · Imperium Code, Beirut *(2019 – 2020)* — 10+ responsive web apps; full-stack (PHP, MySQL, JavaScript); RESTful APIs & reusable UI components.
+- **Senior Software Engineer** · Tamm, Dammam, KSA *(Jan 2026 – present)* — architected a multi-tenant e-commerce platform (15 microservices, 40+ integrations) on AWS EKS + Grafana; led a team of 8; cut infra costs 50% & manual ops 70%; onboarding 3 months → 1 week via AI-assisted workflows.
+- **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 – Nov 2025)* — 7 microservices powering an RWA marketplace across 6 blockchain networks; zero-downtime AWS account migration (12 services); cut Docker images 90% & CI/CD runtimes 50%.
+- **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 – Aug 2024)* — led 5 & mentored 3; APISIX + Keycloak (8+ identity providers); IoT/RabbitMQ for 100+ bikes & 300+ battery stations.
+- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 – Nov 2022)* — 10+ Node.js microservices; +40% DB perf via schema optimization; mobile banking app with 5+ payment gateways.
+- **Full Stack Developer** · Imperium Code, Beirut *(Jan 2019 – Dec 2020)* — 10+ web apps; full-stack (PHP, MySQL, JavaScript); RESTful APIs & reusable components.
 
-🎓 MSc Software Engineering · BSc Computer Science
-📜 Solidity Bootcamp — Encode Club (Cert #11269) · Claude Code — Academind
-🗣️ Arabic (native) · English (fluent)
+🎓 M.Sc. Software Engineering, Lebanese University *(2019–2021)* · B.A. Computer Science, Lebanese University *(2016–2019)*
+📜 Solidity Bootcamp — Encode Club *(2024)*
+🗣️ Arabic (native) · English (professional)
+
+---
+
+## Key Achievements
+
+- 🚀 Accelerated release cycles by **200%** through automation and AI-assisted workflows.
+- 📦 Reduced Docker image sizes by **90%** and CI/CD execution times by **50%**.
+- ⏱️ Shortened onboarding from **3 months to 1 week** via AI-assisted workflows.
+- 🗄️ Improved database performance by **40%** through schema optimization and migrations.
+- ✅ Raised banking application test coverage to **55%**.
+- 👥 Led engineering initiatives across teams of up to **8 engineers**.
 
 ---
 
@@ -88,11 +100,10 @@ I design and ship high-performance backend architectures and lead engineering in
 
 | Project | What it is |
 | --- | --- |
-| **Personality Plus AI App** | Bilingual (EN/AR) AI personality platform — adaptive AI-driven assessments on Supabase, built with Claude. |
-| **LLM Campaign Manager** | Multi-agent campaign manager (CrewAI + OpenAI) across Twitter, Telegram & finance APIs. |
-| **AI Video Processing Platform** | Scalable video rendering (Flask, FFmpeg, MoviePy) on AWS EC2/S3 + EventBridge→Lambda. |
-| **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI. |
-| **Web Performance & UX** | Full-stack performance work (Akamai, ImageKit, BranchIO, AWS Lambda) — ~30% faster frontend. |
+| **AI Video Processing Platform** | Distributed video processing (Python, RabbitMQ, Celery) — queue-based pipelines with retries on AWS Lambda + S3. |
+| **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI APIs. |
+| **Web Performance & Media Delivery** | Frontend perf +30% (Akamai, ImageKit); BranchIO deep-linking & AWS Lambda workflows. |
+| **Banking Application** | Backend APIs with Kafka integration to core banking; 55% test coverage; K8s deploys via ArgoCD & Rancher. |
 
 More on my site → **[issahalabi.com](https://issahalabi.com)**
 
