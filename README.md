@@ -1,10 +1,14 @@
 <h1 align="center">Hi, I'm Issa Al-Halabi 👋</h1>
 
 <p align="center">
-  <b>Senior Software Engineer — Node.js, AWS & Distributed Systems</b><br/>
-  Deep backend expertise with strong software architecture capabilities.<br/>
-  7+ years building cloud-native platforms and distributed microservices<br/>
-  across <b>fintech · e-commerce · AI · IoT · EdTech · Web3</b>.
+  <b>Senior Software Engineer — Architecture & Leadership</b><br/>
+  TypeScript · NodeJs · ReactJs · Kafka · K8s · Event-Driven · DevOps · AI Agent Automation<br/>
+  7+ years building and owning full-stack platforms<br/>
+  across <b>e-commerce · fintech · IoT · EdTech · Web3</b>.
+</p>
+
+<p align="center">
+  <i>I build platforms and keep them shipping.</i>
 </p>
 
 <p align="center">
@@ -18,72 +22,97 @@
 
 ## About
 
-I design and operate **scalable backend systems** and lead **architecture decisions** that deliver reliable products at scale.
+I set architecture across **full-stack TypeScript** codebases — React and React Native front ends over Node.js and NestJS microservices on PostgreSQL — and own the infrastructure underneath them on AWS and Kubernetes: reliability, deploys, security, and cost.
 
-- 🔭 Leading a **multi-tenant e-commerce platform** with 15 microservices and 40+ integrations.
-- 🧠 Improving engineering productivity through **automation and AI-assisted workflows**.
-- ⛓️ Built **Web3 / RWA marketplace** systems across six blockchain networks.
-- 🧩 Passionate about **reliability, observability and engineering effectiveness**.
+- 🔭 Currently at **tamm**, leading a multi-tenant e-commerce platform on AWS EKS.
+- 🧑‍💻 Technical leader who still ships code weekly — architecture reviews and pull requests both.
+- 🤖 Build **AI-assisted workflows** into how teams work, not around them — internal agents, MCP tooling, generated context layers.
+- ⛓️ Comfortable in **Web3**: RWA marketplaces, Solidity, and multi-chain indexing.
+- 🧩 Care most about **reliability, observability, and engineering effectiveness**.
+
+---
+
+## Leadership & Impact
+
+- **Led** architecture across teams of up to 8 engineers, managed a team of 5, and mentored 3 developers across mobile, web, and backend.
+- **Shipped** React and React Native front ends alongside backend services across three roles, including a **30%** front-end performance improvement.
+- **Built** the AI-native workflow — internal agents, MCP tooling, and a generated context layer — cutting onboarding from **3 months to 1 week** and speeding release cycles **200%**.
+- **Reduced** infrastructure costs **50%**, manual operations **70%**, and support effort **50%**.
+- **Delivered** a Kafka-driven merch design-and-rendering microservice generating print-ready files and 2D/3D previews via headless WebGL.
 
 ---
 
 ## Tech Stack
 
-**Languages & Frameworks**
+**Languages & Runtime**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat&logo=reactquery&logoColor=white)
+
+**Backend & Architecture**
+
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+![REST](https://img.shields.io/badge/REST%20APIs-005571?style=flat)
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS%20EKS%20%C2%B7%20Lambda%20%C2%B7%20S3-232F3E?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat&logo=argo&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 
-**Databases**
+**Databases & Messaging**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
-
-**Messaging**
-
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 
-**AI & Applied**
+**AI & Automation**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20APIs-412991?style=flat)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP%20Servers-000000?style=flat&logo=anthropic&logoColor=white)
+![Agents](https://img.shields.io/badge/Agentic%20Workflows-6E56CF?style=flat)
+
+**Web3**
+
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
 ![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=flat&logo=ethereum&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-4A4A2A?style=flat)
+![Alchemy](https://img.shields.io/badge/Alchemy-0A1F3D?style=flat&logo=alchemy&logoColor=white)
 
-> **System Design:** Microservices · Distributed Systems · Event-Driven Architecture (Kafka, RabbitMQ, SSE, Socket.io) · Serverless (Lambda, Step Functions)
+> **System Design:** Microservices · Multi-Tenancy · Distributed Systems · Event-Driven Architecture (Kafka, RabbitMQ, SSE, Socket.io) · Serverless (Lambda, Step Functions)
 >
-> **Engineering Practices:** Distributed Tracing · Observability · CI/CD · Keycloak/JWT · Testing (Jest) · Agile/Scrum
+> **Testing, Auth & Observability:** Jest · React Testing Library · Grafana · Distributed Tracing · Keycloak/JWT · CI/CD · Agile/Scrum
 
 ---
 
 ## Experience Highlights
 
-- **Senior Software Engineer** · Tamm, Dammam, KSA *(Jan 2026 – present)* — leading the design of a multi-tenant e-commerce platform (15 microservices, 40+ integrations, AWS EKS) and a team of 8; cut infrastructure costs 50%, manual ops 70%, and onboarding from 3 months to 1 week while accelerating release cycles 200%.
-- **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 – Nov 2025)* — designed and delivered 7 microservices and migrated 12 services to a new AWS account with zero downtime; operated workers across six blockchain networks; reduced Docker image sizes by 90% and CI/CD runtimes by 50%.
-- **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 – Aug 2024)* — led 5 engineers and mentored 3; unified 8+ identity providers behind APISIX + Keycloak; built IoT messaging (RabbitMQ) for 100+ bikes and 300+ battery stations.
-- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 – Nov 2022)* — built 10+ Node.js microservices and a mobile banking app with 5+ payment gateways; optimized schemas for +40% database performance.
-- **Full Stack Developer** · Imperium Code, Beirut *(Jan 2019 – Dec 2020)* — shipped 10+ production web apps and RESTful APIs.
+- **Senior Software Engineer** · Tamm, Dammam, KSA *(Jan 2026 – present)* — leading the design of a 15-service e-commerce platform (40+ payment, logistics, and banking integrations) and directing architecture across a team of 8; built the React front end in TypeScript, a Kafka-driven merch design and rendering microservice with 2D/3D previews, and a Kafka outbox pattern across 20+ modules; established an AI-native workflow with AI agents that cut onboarding from 3 months to 1 week and sped release cycles 200%, while cutting infrastructure costs 50%, manual ops 70%, and support effort 50%.
+- **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 – Nov 2025)* — delivered 7 event-driven microservices powering an RWA marketplace across 6 blockchain networks and executed a zero-downtime AWS account migration across 12 services; built a real-time SSE system on Lambda and Step Functions; reduced Docker image sizes 90% and CI/CD execution times 50%.
+- **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 – Aug 2024)* — led 5 engineers and mentored 3 across mobile, web, and backend; delivered the React Native app and React web dashboard for fleet operations; designed a microservices platform on APISIX and Keycloak unifying auth across 8+ identity providers; enabled real-time operations for 100+ bikes and 300+ battery stations over RabbitMQ.
+- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 – Nov 2022)* — built 10+ Node.js microservices across fintech, e-commerce, and EdTech, a React Native banking app with an Egyptian bank integrating 5+ payment gateways, and an e-learning platform with video uploads and Socket.io playback tracking; improved database performance 40%.
+- **Full Stack Developer** · Imperium Code, Beirut *(Jan 2019 – Dec 2020)* — shipped 10+ web applications with PHP, JavaScript, MySQL, and REST APIs, plus custom WordPress themes and plugins.
 
 🎓 M.Sc. Software Engineering, Lebanese University *(2019–2021)* · B.A. Computer Science, Lebanese University *(2016–2019)*
-📜 Solidity Bootcamp — Encode Club *(2024)*
+📜 AI Engineer Core Track — LLM Engineering, RAG & Agents (Ligency / Ed Donner, 2026) · Solidity Bootcamp — Encode Club *(2024, 210 hours, top 4.3% of cohort)* · AWS Certified Cloud Practitioner · CCNA1 Networking
 🗣️ Arabic (native) · English (professional)
 
 ---
@@ -92,9 +121,10 @@ I design and operate **scalable backend systems** and lead **architecture decisi
 
 | Project | What it is |
 | --- | --- |
+| **React Web Performance & Media Delivery** | Front-end performance +30% via code splitting, memoization, and render profiling, alongside Akamai/ImageKit optimizations and BranchIO deep-linking. |
+| **Banking Application** | Backend APIs integrated with core banking over Kafka; test coverage raised 55%, Kubernetes deployments via ArgoCD and Rancher. |
 | **AI Video Processing Platform** | Distributed video pipelines (Python, RabbitMQ, Celery) — queue-based processing with retries on AWS Lambda + S3. |
-| **Banking Application** | Core banking backend services with Kafka integration and Kubernetes deployments via ArgoCD and Rancher. |
-| **Web Performance & Media Delivery** | Frontend performance +30% (Akamai, ImageKit); BranchIO deep-linking & AWS Lambda workflows. |
+| **AI-Powered Market & Social Media Platform** | CrewAI agents orchestrating automated financial market research and Twitter/Telegram engagement, with OpenAI GPT models and a Streamlit UI. |
 | **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI APIs. |
 
 ---
@@ -109,4 +139,4 @@ I design and operate **scalable backend systems** and lead **architecture decisi
 
 ---
 
-<p align="center"><i>Backend depth and architectural judgment — building systems that scale reliably.</i></p>
+<p align="center"><i>Full-stack ownership and architectural judgment — from the React screen to the Kubernetes cluster.</i></p>
