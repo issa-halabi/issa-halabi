@@ -1,10 +1,10 @@
 <h1 align="center">Hi, I'm Issa Al-Halabi 👋</h1>
 
 <p align="center">
-  <b>Senior Software Engineer — Architecture & Leadership</b><br/>
-  TypeScript · NodeJs · ReactJs · Kafka · K8s · Event-Driven · DevOps · AI Agent Automation<br/>
+  <b>Senior Software Engineer | Architecture & Leadership</b><br/>
+  TypeScript · React.js · Node.js · AWS · Kubernetes · Kafka · Event-Driven · DevOps · AI Agents & Automation<br/>
   7+ years building and owning full-stack platforms<br/>
-  across <b>e-commerce · fintech · IoT · EdTech · Web3</b>.
+  across <b>e-commerce · fintech · AI · IoT · EdTech · Web3</b>.
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
 
 ## About
 
-I set architecture across **full-stack TypeScript** codebases — React and React Native front ends over Node.js and NestJS microservices on PostgreSQL — and own the infrastructure underneath them on AWS and Kubernetes: reliability, deploys, security, and cost.
+I set architecture across **full-stack TypeScript** codebases, React and React Native front ends over Node.js and NestJS microservices on PostgreSQL, and own the infrastructure underneath them on AWS and Kubernetes: reliability, deploys, security, and cost.
 
-- 🔭 Currently at **tamm**, leading a multi-tenant e-commerce platform on AWS EKS.
-- 🧑‍💻 Technical leader who still ships code weekly — architecture reviews and pull requests both.
-- 🤖 Build **AI-assisted workflows** into how teams work, not around them — internal agents, MCP tooling, generated context layers.
+- 🔭 Currently at **Tamm**, leading a multi-tenant e-commerce platform on AWS EKS.
+- 🧑‍💻 Technical leader who still ships code weekly: architecture reviews and pull requests both.
+- 🤖 Build **AI-assisted workflows** into how teams work, not around them: internal agents, MCP tooling, generated context layers.
 - ⛓️ Comfortable in **Web3**: RWA marketplaces, Solidity, and multi-chain indexing.
 - 🧩 Care most about **reliability, observability, and engineering effectiveness**.
 
@@ -36,7 +36,7 @@ I set architecture across **full-stack TypeScript** codebases — React and Reac
 
 - **Led** architecture across teams of up to 8 engineers, managed a team of 5, and mentored 3 developers across mobile, web, and backend.
 - **Shipped** React and React Native front ends alongside backend services across three roles, including a **30%** front-end performance improvement.
-- **Built** the AI-native workflow — internal agents, MCP tooling, and a generated context layer — cutting onboarding from **3 months to 1 week** and speeding release cycles **200%**.
+- **Built** the AI-native workflow (internal agents, MCP tooling, and a generated context layer), cutting onboarding from **3 months to 1 week** and speeding release cycles **200%**.
 - **Reduced** infrastructure costs **50%**, manual operations **70%**, and support effort **50%**.
 - **Delivered** a Kafka-driven merch design-and-rendering microservice generating print-ready files and 2D/3D previews via headless WebGL.
 
@@ -105,14 +105,14 @@ I set architecture across **full-stack TypeScript** codebases — React and Reac
 
 ## Experience Highlights
 
-- **Senior Software Engineer** · Tamm, Dammam, KSA *(Jan 2026 – present)* — leading the design of a 15-service e-commerce platform (40+ payment, logistics, and banking integrations) and directing architecture across a team of 8; built the React front end in TypeScript, a Kafka-driven merch design and rendering microservice with 2D/3D previews, and a Kafka outbox pattern across 20+ modules; established an AI-native workflow with AI agents that cut onboarding from 3 months to 1 week and sped release cycles 200%, while cutting infrastructure costs 50%, manual ops 70%, and support effort 50%.
-- **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 – Nov 2025)* — delivered 7 event-driven microservices powering an RWA marketplace across 6 blockchain networks and executed a zero-downtime AWS account migration across 12 services; built a real-time SSE system on Lambda and Step Functions; reduced Docker image sizes 90% and CI/CD execution times 50%.
-- **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 – Aug 2024)* — led 5 engineers and mentored 3 across mobile, web, and backend; delivered the React Native app and React web dashboard for fleet operations; designed a microservices platform on APISIX and Keycloak unifying auth across 8+ identity providers; enabled real-time operations for 100+ bikes and 300+ battery stations over RabbitMQ.
-- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 – Nov 2022)* — built 10+ Node.js microservices across fintech, e-commerce, and EdTech, a React Native banking app with an Egyptian bank integrating 5+ payment gateways, and an e-learning platform with video uploads and Socket.io playback tracking; improved database performance 40%.
-- **Full Stack Developer** · Imperium Code, Beirut *(Jan 2019 – Dec 2020)* — shipped 10+ web applications with PHP, JavaScript, MySQL, and REST APIs, plus custom WordPress themes and plugins.
+- **Senior Software Engineer** · Tamm, Dammam, KSA *(Dec 2025 to present)*: leading the design of a 15-service e-commerce platform (40+ payment, logistics, and banking integrations) and directing architecture across a team of 8; built the React front end in TypeScript, a Kafka-driven merch design and rendering microservice with 2D/3D previews, and a Kafka outbox pattern across 20+ modules; established an AI-native workflow with AI agents that cut onboarding from 3 months to 1 week and sped release cycles 200%, while cutting infrastructure costs 50%, manual ops 70%, and support effort 50%.
+- **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 to Nov 2025)*: delivered 7 event-driven microservices powering an RWA marketplace across 6 blockchain networks and executed a zero-downtime AWS account migration across 12 services; built a real-time SSE system on Lambda and Step Functions; reduced Docker image sizes 90% and CI/CD execution times 50%.
+- **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 to Aug 2024)*: led 5 engineers and mentored 3 across mobile, web, and backend; delivered the React Native app and React web dashboard for fleet operations; designed a microservices platform on APISIX and Keycloak unifying auth across 8+ identity providers; enabled real-time operations for 100+ bikes and 300+ battery stations over RabbitMQ.
+- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 to Nov 2022)*: built 10+ Node.js microservices across fintech, e-commerce, and EdTech, a React Native banking app with an Egyptian bank integrating 5+ payment gateways, and an e-learning platform with video uploads and Socket.io playback tracking; improved database performance 40%.
+- **Full Stack Developer** · Imperium Code, Beirut *(Jan 2019 to Dec 2020)*: shipped 10+ web applications with PHP, JavaScript, MySQL, and REST APIs, plus custom WordPress themes and plugins.
 
-🎓 M.Sc. Software Engineering, Lebanese University *(2019–2021)* · B.A. Computer Science, Lebanese University *(2016–2019)*
-📜 AI Engineer Core Track — LLM Engineering, RAG & Agents (Ligency / Ed Donner, 2026) · Solidity Bootcamp — Encode Club *(2024, 210 hours, top 4.3% of cohort)* · AWS Certified Cloud Practitioner · CCNA1 Networking
+🎓 M.Sc. Software Engineering, Lebanese University *(2019 to 2021)* · B.A. Computer Science, Lebanese University *(2016 to 2019)*
+📜 AI Engineer Core Track: LLM Engineering, RAG & Agents (Ligency / Ed Donner, 2026) · Solidity Bootcamp, Encode Club *(2024, 210 hours, top 4.3% of cohort)* · AWS Certified Cloud Practitioner · CCNA1 Networking
 🗣️ Arabic (native) · English (professional)
 
 ---
@@ -123,9 +123,9 @@ I set architecture across **full-stack TypeScript** codebases — React and Reac
 | --- | --- |
 | **React Web Performance & Media Delivery** | Front-end performance +30% via code splitting, memoization, and render profiling, alongside Akamai/ImageKit optimizations and BranchIO deep-linking. |
 | **Banking Application** | Backend APIs integrated with core banking over Kafka; test coverage raised 55%, Kubernetes deployments via ArgoCD and Rancher. |
-| **AI Video Processing Platform** | Distributed video pipelines (Python, RabbitMQ, Celery) — queue-based processing with retries on AWS Lambda + S3. |
+| **AI Video Processing Platform** | Distributed video pipelines (Python, RabbitMQ, Celery): queue-based processing with retries on AWS Lambda + S3. |
 | **AI-Powered Market & Social Media Platform** | CrewAI agents orchestrating automated financial market research and Twitter/Telegram engagement, with OpenAI GPT models and a Streamlit UI. |
-| **Chatbot SQL Generator** | Natural-language → safe, scoped SQL via Flask, LangChain & OpenAI APIs. |
+| **Chatbot SQL Generator** | Natural language to safe, scoped SQL via Flask, LangChain & OpenAI APIs. |
 
 ---
 
@@ -139,4 +139,4 @@ I set architecture across **full-stack TypeScript** codebases — React and Reac
 
 ---
 
-<p align="center"><i>Full-stack ownership and architectural judgment — from the React screen to the Kubernetes cluster.</i></p>
+<p align="center"><i>Full-stack ownership and architectural judgment, from the React screen to the Kubernetes cluster.</i></p>
