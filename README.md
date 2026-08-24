@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  📍 Al Khobar, Saudi Arabia &nbsp;·&nbsp; 🇱🇧 Lebanese &nbsp;·&nbsp; open to senior roles across the Gulf<br/>
+  📍 Riyadh, Saudi Arabia &nbsp;·&nbsp; 🇱🇧 Lebanese &nbsp;·&nbsp; open to senior roles across the Gulf<br/>
   <a href="https://issahalabi.com">🌐 issahalabi.com</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/issahalabi/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:issa.halabi.99@gmail.com">Email</a>
