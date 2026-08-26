@@ -14,7 +14,7 @@
 <p align="center">
   📍 Riyadh, Saudi Arabia &nbsp;·&nbsp; 🇱🇧 Lebanese &nbsp;·&nbsp; open to senior roles across the Gulf<br/>
   <a href="https://issahalabi.com">🌐 issahalabi.com</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/issahalabi/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/issa-halabi/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:issa.halabi.99@gmail.com">Email</a>
 </p>
 
@@ -133,7 +133,7 @@ I set architecture across **full-stack TypeScript** codebases, React and React N
 
 <p align="center">
   <a href="https://issahalabi.com"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/issahalabi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/issa-halabi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:issa.halabi.99@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
