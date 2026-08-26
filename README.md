@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Senior Software Engineer | Architecture & Leadership</b><br/>
-  TypeScript · React.js · Node.js · AWS · Kubernetes · Kafka · Event-Driven · DevOps · AI Agents & Automation<br/>
+  TypeScript · React · Node · AWS · Kubernetes · Kafka · Event-Driven · DevOps · AI Agents & Automation<br/>
   7+ years building and owning full-stack platforms<br/>
   across <b>e-commerce · fintech · AI · IoT · EdTech · Web3</b>.
 </p>
@@ -22,7 +22,7 @@
 
 ## About
 
-I set architecture across **full-stack TypeScript** codebases, React and React Native front ends over Node.js and NestJS microservices on PostgreSQL, and own the infrastructure underneath them on AWS and Kubernetes: reliability, deploys, security, and cost.
+I set architecture across **full-stack TypeScript** codebases, React and React Native front ends over Node and NestJS microservices on PostgreSQL, and own the infrastructure underneath them on AWS and Kubernetes: reliability, deploys, security, and cost.
 
 - 🔭 Currently at **Tamm**, leading a multi-tenant e-commerce platform on AWS EKS.
 - 🧑‍💻 Technical leader who still ships code weekly: architecture reviews and pull requests both.
@@ -108,7 +108,7 @@ I set architecture across **full-stack TypeScript** codebases, React and React N
 - **Senior Software Engineer** · Tamm, Dammam, KSA *(Dec 2025 to present)*: leading the design of a 15-service e-commerce platform (40+ payment, logistics, and banking integrations) and directing architecture across a team of 8; built the React front end in TypeScript, a Kafka-driven merch design and rendering microservice with 2D/3D previews, and a Kafka outbox pattern across 20+ modules; established an AI-native workflow with AI agents that cut onboarding from 3 months to 1 week and sped release cycles 200%, while cutting infrastructure costs 50%, manual ops 70%, and support effort 50%.
 - **Senior Software Engineer** · Polytrade, Dubai *(Sep 2024 to Nov 2025)*: delivered 7 event-driven microservices powering an RWA marketplace across 6 blockchain networks and executed a zero-downtime AWS account migration across 12 services; built a real-time SSE system on Lambda and Step Functions; reduced Docker image sizes 90% and CI/CD execution times 50%.
 - **Senior Software Engineer** · Drive Terra, Dubai *(Jan 2023 to Aug 2024)*: led 5 engineers and mentored 3 across mobile, web, and backend; delivered the React Native app and React web dashboard for fleet operations; designed a microservices platform on APISIX and Keycloak unifying auth across 8+ identity providers; enabled real-time operations for 100+ bikes and 300+ battery stations over RabbitMQ.
-- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 to Nov 2022)*: built 10+ Node.js microservices across fintech, e-commerce, and EdTech, a React Native banking app with an Egyptian bank integrating 5+ payment gateways, and an e-learning platform with video uploads and Socket.io playback tracking; improved database performance 40%.
+- **Software Engineer** · Eurisko Mobility, Adma, Lebanon *(Feb 2021 to Nov 2022)*: built 10+ Node microservices across fintech, e-commerce, and EdTech, a React Native banking app with an Egyptian bank integrating 5+ payment gateways, and an e-learning platform with video uploads and Socket.io playback tracking; improved database performance 40%.
 - **Full Stack Developer** · Imperium Code, Beirut *(Jan 2019 to Dec 2020)*: shipped 10+ web applications with PHP, JavaScript, MySQL, and REST APIs, plus custom WordPress themes and plugins.
 
 🎓 M.Sc. Software Engineering, Lebanese University *(2019 to 2021)* · B.A. Computer Science, Lebanese University *(2016 to 2019)*
