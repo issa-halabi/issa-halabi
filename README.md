@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Issa Al-Halabi 👋</h1>
 
 <p align="center">
-  <b>Senior Software Engineer | Engineering Lead | Architecture & Platform Ownership</b><br/>
+  <b>Solution Architect & Engineering Lead | Microservices, Cloud & AI</b><br/>
   Node.js · TypeScript · NestJS · React · AWS · Kubernetes · Kafka · DevOps · CI/CD<br/>
   Payments & Integrations · AI Agents & Automation<br/>
   7+ years building and owning platforms<br/>
